@@ -1,0 +1,17 @@
+# 统一换行：仓库内存 LF，Windows 脚本检出为 CRLF
+* text=auto eol=lf
+
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# 二进制/图片不参与换行转换（虽然图片已被 .gitignore 排除，双保险）
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.bmp binary
+*.tif binary
+*.tiff binary
+*.webp binary
+*.heic binary
+*.heif binary
