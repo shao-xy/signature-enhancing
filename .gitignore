@@ -46,3 +46,8 @@ Thumbs.db
 desktop.ini
 .DS_Store
 *.log
+
+# ---- 例外：仓库自带的文档示意图 ----
+# docs/ 下是程序合成的虚构名字（"李明"），不含任何真实签名，因此允许入库
+!/docs/
+!/docs/*.png
